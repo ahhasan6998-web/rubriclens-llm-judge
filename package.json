@@ -1,0 +1,24 @@
+{
+  "name": "rubriclens-llm-judge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LLM-as-a-judge pairwise response evaluator on Cloudflare Workers AI",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250901.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "wrangler": "4.35.0"
+  }
+}

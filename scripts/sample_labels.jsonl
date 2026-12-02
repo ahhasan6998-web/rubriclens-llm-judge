@@ -1,0 +1,6 @@
+{"prompt": "What is 2+2?", "responseA": "4", "responseB": "5", "human_preference": "A"}
+{"prompt": "Capital of France?", "responseA": "Berlin", "responseB": "Paris is the capital of France.", "human_preference": "B"}
+{"prompt": "Say hello.", "responseA": "Hello!", "responseB": "Hello!", "human_preference": "tie"}
+{"prompt": "Reverse a string in Python.", "responseA": "s[::-1]", "responseB": "s.reverse()", "human_preference": "A"}
+{"prompt": "Explain gravity in one sentence.", "responseA": "Gravity is a force.", "responseB": "Gravity is the attractive force between masses, proportional to their mass and inversely to distance squared.", "human_preference": "B"}
+{"prompt": "Name a primary color.", "responseA": "Red.", "responseB": "Blue.", "human_preference": "tie"}

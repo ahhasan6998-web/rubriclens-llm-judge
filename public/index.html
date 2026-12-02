@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RubricLens - LLM-as-a-Judge</title>
+<meta name="description" content="Pairwise LLM-as-a-judge evaluator with a weighted rubric.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>RubricLens</h1><p class="sub">Pairwise LLM-as-a-judge with a weighted rubric</p></div>
+  <button id="loadExample" type="button" class="ghost">Load example</button>
+</header>
+<main>
+  <section class="card">
+    <label for="prompt">Prompt</label>
+    <textarea id="prompt" rows="4" placeholder="The task the user gave the model"></textarea>
+    <div class="grid2">
+      <div><label for="respA">Response A</label><textarea id="respA" rows="10"></textarea></div>
+      <div><label for="respB">Response B</label><textarea id="respB" rows="10"></textarea></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Rubric</h2>
+    <div id="rubric"></div>
+    <div class="row">
+      <button id="addCrit" type="button" class="ghost">Add criterion</button>
+      <button id="resetRubric" type="button" class="ghost">Reset to default</button>
+    </div>
+  </section>
+
+  <div class="row actions">
+    <label class="check"><input type="checkbox" id="swap"> Position-bias check (judge again with A/B swapped)</label>
+    <button id="run" type="button">Evaluate</button>
+  </div>
+  <p id="status" role="status"></p>
+
+  <section id="results" class="card" hidden>
+    <h2>Results</h2>
+    <div class="scroll"><table id="scores"></table></div>
+    <div class="pref">
+      <div class="bar"><span>A</span><div class="track"><div id="marker"></div></div><span>B</span></div>
+      <p id="prefLabel"></p>
+      <p id="bias"></p>
+    </div>
+    <h3>Justification</h3>
+    <p id="justification"></p>
+    <button id="copy" type="button" class="ghost">Copy as JSON</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

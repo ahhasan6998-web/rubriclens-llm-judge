@@ -1,0 +1,7 @@
+{
+  "name": "rubriclens-llm-judge",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-01",
+  "ai": { "binding": "AI" },
+  "assets": { "directory": "./public" }
+}
